@@ -1,0 +1,186 @@
+[
+ {
+  "name": "Fuel needed",
+  "unit": "L",
+  "fields": [
+   {
+    "label": "Distance (km)",
+    "default": 1450.0
+   },
+   {
+    "label": "Consumption (L/100km)",
+    "default": 6.8
+   }
+  ],
+  "expr": "a*b/100"
+ },
+ {
+  "name": "Fuel cost",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Fuel (L)",
+    "default": 98.6
+   },
+   {
+    "label": "Price (\u20ac/L)",
+    "default": 1.85
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Driving time",
+  "unit": "hours",
+  "fields": [
+   {
+    "label": "Distance (km)",
+    "default": 1450.0
+   },
+   {
+    "label": "Average speed (km/h)",
+    "default": 82.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Cost per person",
+  "unit": "\u20ac/person",
+  "fields": [
+   {
+    "label": "Total trip cost (\u20ac)",
+    "default": 980.0
+   },
+   {
+    "label": "People",
+    "default": 4.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Distance per day",
+  "unit": "km/day",
+  "fields": [
+   {
+    "label": "Total distance (km)",
+    "default": 1450.0
+   },
+   {
+    "label": "Driving days",
+    "default": 6.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Fuel and tolls per km",
+  "unit": "\u20ac/km",
+  "fields": [
+   {
+    "label": "Fuel cost (\u20ac)",
+    "default": 182.0
+   },
+   {
+    "label": "Tolls (\u20ac)",
+    "default": 96.0
+   },
+   {
+    "label": "Distance (km)",
+    "default": 1450.0
+   }
+  ],
+  "expr": "(a+b)/c"
+ },
+ {
+  "name": "Hotel nights cost",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Nights",
+    "default": 5.0
+   },
+   {
+    "label": "Price per night (\u20ac)",
+    "default": 95.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Trip CO2",
+  "unit": "kg CO2",
+  "fields": [
+   {
+    "label": "Fuel used (L)",
+    "default": 98.6
+   },
+   {
+    "label": "Factor (kg CO2/L)",
+    "default": 2.31
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Rest stops to plan",
+  "unit": "stops",
+  "fields": [
+   {
+    "label": "Driving hours",
+    "default": 17.7
+   },
+   {
+    "label": "Stop every (hours)",
+    "default": 2.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Average speed needed",
+  "unit": "km/h",
+  "fields": [
+   {
+    "label": "Distance today (km)",
+    "default": 420.0
+   },
+   {
+    "label": "Hours available",
+    "default": 5.5
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Luggage per person",
+  "unit": "kg/person",
+  "fields": [
+   {
+    "label": "Total luggage (kg)",
+    "default": 68.0
+   },
+   {
+    "label": "People",
+    "default": 4.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Budget remaining",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Budget (\u20ac)",
+    "default": 1400.0
+   },
+   {
+    "label": "Spent so far (\u20ac)",
+    "default": 980.0
+   }
+  ],
+  "expr": "a-b"
+ }
+]
